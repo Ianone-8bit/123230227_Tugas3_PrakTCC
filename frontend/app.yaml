@@ -1,0 +1,13 @@
+runtime: python312
+
+handlers:
+  - url: /static
+    static_dir: build/static
+
+  - url: /(.*\.(json|ico|js|css|png|jpg|gif|svg|woff|woff2|ttf|eot))$
+    static_files: build/\1
+    upload: build/.*
+
+  - url: /.*
+    static_files: build/index.html
+    upload: build/index.html

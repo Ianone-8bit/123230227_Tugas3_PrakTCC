@@ -1,0 +1,57 @@
+
+### 1. Health Check - Cek backend aktif
+GET https://notes-backend-25672599351.asia-southeast2.run.app/
+Content-Type: application/json
+
+### 2. GET - Lihat semua catatan
+GET https://notes-backend-25672599351.asia-southeast2.run.app/api/notes
+Content-Type: application/json
+
+
+### 3. POST - Tambah catatan baru
+POST https://notes-backend-25672599351.asia-southeast2.run.app/api/notes
+Content-Type: application/json
+
+{
+  "title": "Hidup OWI",
+  "content": "MBG Enak"
+}
+
+
+### 4. POST - Tambah catatan kedua
+POST https://notes-backend-25672599351.asia-southeast2.run.app/api/notes
+Content-Type: application/json
+
+{
+  "title": "SAWITJI",
+  "content": "1234567890"
+}
+
+
+### 5. GET - Lihat semua catatan (setelah ditambah)
+GET https://notes-backend-25672599351.asia-southeast2.run.app/api/notes
+Content-Type: application/json
+
+
+### 6. GET - Lihat satu catatan berdasarkan ID (ganti 1 dengan id yang ada)
+GET https://notes-backend-25672599351.asia-southeast2.run.app/api/notes/1
+Content-Type: application/json
+
+
+### 7. PUT - Edit catatan berdasarkan ID (ganti 1 dengan id yang ada)
+PUT https://notes-backend-25672599351.asia-southeast2.run.app/api/notes/1
+Content-Type: application/json
+
+{
+  "title": "Ganti CIK",
+  "content": "Mueheheheeh"
+}
+
+### 8. DELETE - Hapus catatan berdasarkan ID (ganti 1 dengan id yang ada)
+DELETE https://notes-backend-25672599351.asia-southeast2.run.app/api/notes/1
+Content-Type: application/json
+
+
+### 9. GET - Lihat semua catatan (setelah dihapus)
+GET https://notes-backend-25672599351.asia-southeast2.run.app/api/notes
+Content-Type: application/json
